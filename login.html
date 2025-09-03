@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="login.css">
+<script src="Java2.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Log In</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="body">
+    <header>
+        <div class="logo"><a href="index.html">Space X</a></div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li class="dropdown">
+                    <a href="#">Planets</a>
+                    <ul class="dropdown-list">
+                        <li><a href="mars.html">Mars</a></li>
+                        <li><a href="jupiter.html">Jupiter</a></li>
+                        <li><a href="saturn.html">Saturn</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <section class="hero">
+        <div class="hero-content">
+            
+            <div id="log">
+                <div id="img-cont">
+            <img src="Images/astro.jpg" id="img" > 
+            </div>
+            <form id="form" action="">
+                <table id="table">
+                <tr>
+                    <td><label for="name">User Name</label></td>
+                    <td><input type="text" id="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="pass"></label>Password</td>
+                    <td><input type="password" id="pass"></td>
+                </tr>    
+                </table>
+                
+            </form>
+            <button id="Login" onclick="myf()" type="button">Log in</button>   
+           
+            <p id="message1"></p>
+            <p id="message2"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Space X. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+

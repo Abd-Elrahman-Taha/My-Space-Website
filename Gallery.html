@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="gaallery.css">
+<script src="Java2.js"></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="gaallery.css">
+
+</head>
+<body id="body">
+   
+    <header>
+        <div class="logo"><a href="index.html">Space X</a></div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li class="dropdown">
+                    <a href="#">Planets</a>
+                    <ul class="dropdown-list">
+                        <li><a href="mars.html">Mars</a></li>
+                        <li><a href="jupiter.html">Jupiter</a></li>
+                        <li><a href="saturn.html">Saturn</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+  
+
+    <div id="overlay11">
+    <section class="hero">
+        <div class="hero-content">
+         <h1 style="text-align: center;font-size: 50px;color: #ff4081;height: fit-content;width: 100%;">SOLAR SYSTEM</h1>
+         <div id="main2">
+            
+        <div class="buttons">
+            <button onclick="showImages('sun')" id="sun">Sun</button>
+            <button onclick="showImages('mercury')" id="mercury">Mercury</button>
+            <button onclick="showImages('venus')" id="venus">Venus</button>
+            <button onclick="showImages('earth')" id="earth">Earth</button>
+            <button onclick="showImages('mars')" id="mars">Mars</button>
+            <button onclick="showImages('jupiter')" id="jupiter">Jupiter</button>
+            <button onclick="showImages('saturn')" id="saturn">Saturn</button>
+            <button onclick="showImages('uranus')" id="uranus">Uranus</button>
+            <button onclick="showImages('neptune')" id="neptune">Neptune</button>
+            <button onclick="showImages('all')" id="all">All</button>
+        </div>
+
+        <div class="image-container" id="imageContainer"></div>
+    </div>
+
+         </div>
+        </div>
+    </section>
+    
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="home.css">
+    <script src="Java2.js" defer></script>
+</head>
+<body id="body">
+    <header>
+        <div class="logo"><a href="index.html">Space X</a></div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li class="dropdown">
+                    <a href="#">Planets</a>
+                    <ul class="dropdown-list">
+                        
+                        <li><a href="mars.html">Mars</a></li>
+                        <li><a href="jupiter.html">Jupiter</a></li>
+                        <li><a href="saturn.html">Saturn</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="slideshow-container">
+                <!-- Full-size images with numbers and names -->
+                <div class="mySlides fade">
+                    <div class="number">1 / 4</div>
+                    <img src="Images/pexels-alex-andrews-271121-3805983.jpg" alt="Nebula">
+                    <div class="text">Nebula</div>
+                </div>
+                <div class="mySlides fade">
+                    <div class="number">2 / 4</div>
+                    <img src="Images/pexels-felixmittermeier-2832084.jpg" alt="Galaxy">
+                    <div class="text">Galaxy</div>
+                </div>
+                <div class="mySlides fade">
+                    <div class="number">3 / 4</div>
+                    <img src="Images/pexels-neale-lasalle-197020-631477.jpg" alt="Galaxy Eye">
+                    <div class="text">Galaxy Eye</div>
+                </div>
+                <div class="mySlides fade">
+                    <div class="number">4 / 4</div>
+                    <img src="Images/pexels-pixabay-256152.jpg" alt="Satellite">
+                    <div class="text">Satellite</div>
+                </div>
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <div class="thumbnail-row">
+                <div class="thumbnail">
+                    <img class="thumb" src="Images/pexels-alex-andrews-271121-3805983.jpg" onclick="currentSlide(1)" alt="Image 1">
+                </div>
+                <div class="thumbnail">
+                    <img class="thumb" src="Images/pexels-felixmittermeier-2832084.jpg" onclick="currentSlide(2)" alt="Image 2">
+                </div>
+                <div class="thumbnail">
+                    <img class="thumb" src="Images/pexels-neale-lasalle-197020-631477.jpg" onclick="currentSlide(3)" alt="Image 3">
+                </div>
+                <div class="thumbnail">
+                    <img class="thumb" src="Images/pexels-pixabay-256152.jpg" onclick="currentSlide(4)" alt="Image 4">
+                </div>
+            </div>
+            <div id="main">
+                <div id="left">
+                    <h1 style="color: #ff4081;">NEBULA</h1>
+                    <img src="Images/nebula (1).jpg" alt="Nebula">
+                    <p>Nebulae are made up of dust, basic elements such as hydrogen and other ionized gases. They either form through clouds of cold interstellar gas and dust or through the aftermath of a supernova.</p>
+                </div>
+                <div id="center">
+                    <h1 style="color: #ff4081;">MOON</h1>
+                    <img src="Images/moon.jpg" alt="Moon">
+                    <p>The Moon makes Earth a more livable planet by moderating our home planet's wobble on its axis, leading to a relatively stable climate. It also causes tides, creating a rhythm that has guided humans for thousands of years.</p>
+                </div>
+                <div id="right">
+                    <h1 style="color: #ff4081;">SOLAR</h1>
+                    <img src="Images/solar.jpg" alt="Solar">
+                    <p>Dwarf planets, and hundreds of moons, and thousands of asteroids and comets. Our solar system is located in the Orion Spur of the Milky Way, a barred spiral galaxy that's about 100,000 light years across.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>© 2024 Space X. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>   
