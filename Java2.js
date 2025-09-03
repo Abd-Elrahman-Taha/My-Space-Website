@@ -35,11 +35,11 @@ function showImages(planet) {
   imageContainer.innerHTML = ""; // Clear existing images
   const imagePaths = {
     sun: ['Images/sun (1).jpg', 'Images/sun (2).jpg', 'Images/sun (3).jpg'],
-    mercury: ['images/mercury1.jpg', 'Images/mercury (2).jpg', 'Images/mercury (3).jpg'],
+    mercury: ['Images/mercury1.jpg', 'Images/mercury (2).jpg', 'Images/mercury (3).jpg'],
     venus: ['Images/venus.jpg'],
     earth: ['Images/earth (1).jpg', 'Images/earth (2).jpg', 'Images/earth (3).jpg'],
     mars: ['Images/mars (1).jpg', 'Images/mars (2).jpg', 'Images/mars (3).jpg','Images/mars3.jpg'],
-    jupiter: ['Images/jupiter (1).jpg', 'Images/jupiter (2).jpg', 'Images/jupiter3.png','images/jupiter(3).jpg'],
+    jupiter: ['Images/jupiter (1).jpg', 'Images/jupiter (2).jpg', 'Images/jupiter3.png','Images/jupiter(3).jpg'],
     saturn: ['Images/saturn (1).jpg', 'Images/saturn (2).jpg', 'Images/saturn (3).jpg'],
     uranus: ['Images/uranus (1).jpg', 'Images/uranus (2).jpg'],
     neptune: ['Images/neputne (1).jpg', 'Images/neputne (2).jpg']
